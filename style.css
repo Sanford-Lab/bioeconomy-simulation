@@ -375,7 +375,7 @@ h1 {
   display: grid;
   place-items: center;
 
-  padding: 135px 38px 35px;
+  padding: 190px 38px 35px;
 }
 
 #worldMap {
@@ -474,7 +474,7 @@ h1 {
   position: absolute;
 
   left: 28px;
-  top: 50%;
+  top: calc(50% + 28px);
 
   transform: translateY(-50%);
 
@@ -1570,35 +1570,38 @@ h1 {
 
 .treaty-draft-link {
   display: inline-block;
-  margin: 0.75rem 0 1.25rem;
-  padding: 0.85rem 1.25rem;
+  width: fit-content;
 
-  border: 1.5px solid var(--text-muted);
-  border-radius: 14px;
+  margin: 14px 0 0;
+  padding: 12px 18px;
 
-  color: var(--text-muted);
-  font-size: 0.95rem;
-  font-weight: 800;
+  border: 1.5px solid rgba(237,242,243,.35);
+  border-radius: 12px;
+
+  color: var(--muted);
+  background: rgba(255,255,255,.035);
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
   font-style: italic;
-  letter-spacing: 0.04em;
-  text-decoration: none;
+  letter-spacing: .06em;
   text-transform: uppercase;
 
+  text-decoration: underline;
+  text-decoration-style: dashed;
+  text-underline-offset: 4px;
+
+  cursor: pointer;
+
   transition:
-    background 0.2s ease,
-    color 0.2s ease,
-    border-color 0.2s ease,
-    transform 0.2s ease;
+    background .15s ease,
+    border-color .15s ease,
+    color .15s ease;
 }
 
 .treaty-draft-link:hover {
-  background: var(--text-muted);
-  color: var(--background);
-  border-color: var(--text-muted);
-  transform: translateY(-1px);
-}
-
-.treaty-draft-link:focus-visible {
-  outline: 3px solid var(--text-muted);
-  outline-offset: 4px;
+  color: var(--text);
+  background: rgba(237,242,243,.09);
+  border-color: rgba(237,242,243,.7);
 }
