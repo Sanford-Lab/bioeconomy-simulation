@@ -1567,3 +1567,38 @@ h1 {
 .actor-assignment-table th[data-sort-column]:hover {
   text-decoration: underline;
 }
+
+.treaty-draft-link {
+  display: inline-block;
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.85rem 1.25rem;
+
+  border: 1.5px solid var(--text-muted);
+  border-radius: 14px;
+
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  text-transform: uppercase;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.treaty-draft-link:hover {
+  background: var(--text-muted);
+  color: var(--background);
+  border-color: var(--text-muted);
+  transform: translateY(-1px);
+}
+
+.treaty-draft-link:focus-visible {
+  outline: 3px solid var(--text-muted);
+  outline-offset: 4px;
+}
