@@ -1573,6 +1573,7 @@ h1 {
   width: fit-content;
 
   margin: 14px 0 0;
+  margin-bottom: 12px;
   padding: 12px 18px;
 
   border: 1.5px solid rgba(237,242,243,.35);
