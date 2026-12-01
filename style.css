@@ -1571,7 +1571,7 @@ h1 {
 .treaty-draft-link {
   display: block;
   width: fit-content;
-  margin: 0 auto 14px;
+  margin: 0 auto 18px;
   padding: 12px 18px;
 
   border: 1.5px solid rgba(237,242,243,.35);
@@ -1581,7 +1581,7 @@ h1 {
   background: rgba(255,255,255,.035);
 
   font-family: "DM Sans", sans-serif;
-  font-size: 27px;
+  font-size: 26px;
   font-weight: 700;
   font-style: italic;
   letter-spacing: .06em;
@@ -1591,14 +1591,15 @@ h1 {
   text-decoration-style: dashed;
   text-underline-offset: 4px;
 
+  text-align: center;
   cursor: pointer;
 
   transition:
     background .15s ease,
     border-color .15s ease,
-    color .15s ease;
+    color
+ .15s ease;
 }
-
 .treaty-draft-link:hover {
   color: var(--text);
   background: rgba(237,242,243,.09);
